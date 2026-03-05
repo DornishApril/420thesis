@@ -1,0 +1,3 @@
+The purpose of our research is to observe temporal evolution of social media/online platform jargons(niche vocabulary,community terms).
+We will use various text embedding models and pretrained generation/classification models to observe temporal change of vector embeddings of hand-picked
+words in labeled data. 
