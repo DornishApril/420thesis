@@ -1,0 +1,30 @@
+MADOC
+https://zenodo.org/records/14637314
+
+Pushshift
+https://zenodo.org/records/3608135
+
+Feature Engineering for Depression Detection in Social Media(https://www.scitepress.org/Link.aspx?doi=10.5220/0006598604260431)/Temporal Word Embeddings for Early Detection of Psychological Disorders on Social Media:https://link.springer.com/article/10.1007/s41666-025-00186-9
+CLEF/eRisk 2017
+
+City data
+https://zenodo.org/records/10086354
+
+Proactively Identifying Emerging Hacker Threats from the Dark Web
+https://github.com/HongyiZhu/D-GEF
+
+
+RedNote-Vibe: A Dataset for Capturing Temporal Dynamics of AI-Generated Text in Social Media
+https://github.com/testuser03158/RedNote-Vibe
+
+
+Dataset Containing Online Communities Metadata Sets of statistics derived from posts to two sets of online forums, each serving an ideological community. The posts were grouped into six-month time slices; four consecutive time slices were analysed for Community A, and one time slice for Community B. The quantities measured relate to the textual content of users' posts, their level of participation in threads, and the network of other users to whom they are connected by replies and quoting. The data were collected in 2011-2012 as part of an internal project.
+https://researchdata.bath.ac.uk/558/
+
+
+Detecting Early Onset of Depression from Social Media Text using Learned Confidence Scores(https://books.openedition.org/aaccademia/8305)
+eRisk 2018 dataset
+
+A Decade of News Forum Interactions: Threaded Conversations, Signed Votes, and Topical Tags
+https://arxiv.org/abs/2506.22224
+
